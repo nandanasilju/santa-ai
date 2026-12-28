@@ -8,15 +8,15 @@ Santa AI is a Christmas-themed AI chatbot built using Python, FastAPI, and Groq 
 
 ### 🏠 Home Page
 
-![Santa AI Home Page](screenshots/santa-home.png)
+![Santa AI Home Page](screenshorts/santa-home.png)
 
 ### 💭 AI Thinking & Response
 
-![Santa AI Thinking](screenshots/thinking.png)
+![Santa AI Thinking](screenshorts/thinking.png)
 
 ### 🎁 Christmas Gift Recommendations
 
-![Gift Recommendations](screenshots/gift_recomends.png)
+![Gift Recommendations](screenshorts/gift_recomends.png)
 
 ## ✨ Features
 
